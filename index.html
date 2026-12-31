@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="el">
+
+  <head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>My App</title>
+
+<link rel="manifest" href="manifest.json">
+
+<meta name="theme-color" content="#5599df">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+
+<meta name="apple-mobile-web-app-status-bar-style"
+content="default">
+
+<meta name="apple-mobile-web-app-title" content="My App">
+
+<link rel="apple-touch-icon" href="icon-192.png">
+
+<link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="demo-card">
+
+<div class="fixed-background"></div>
+<div class="card-content">
+
+
+  <header>
+    <span>‹</span>
+    <strong>Δελτίο Ταυτότητας </strong>
+    <span>⋮</span>
+  </header>
+
+  <section class="hero">
+<div class="photo">
+<img
+src="IMG_4197%20(1).jpeg"
+alt="Φωτογραφία"
+>
+</div>
+
+    <div class="intro">
+      <small>Αριθμός Ταυτότητας</small>
+      <h2>ΑΟ4920481</h2>
+      <small>ΗΜ. ΕΚΔΟΣΗΣ</small>
+      <h3>03/11/2025</h3>
+    </div>
+  </section>
+  
+  <div class="buttons">
+  
+ 
+<div class="action wallet">
+  <div class="wallet-icon">
+    <img src="apple-wallet.jpg" alt="Apple Wallet">
+  </div>
+  <div class="wallet-text">
+    Προσθήκη στο<br>
+    Apple Wallet
+  </div>
+</div>
+
+
+    
+    <div class="action">
+<svg viewBox="0 0 40 48">
+<path d="M7 2h17l11 11v32H7z" fill="none" stroke="currentColor" stroke-width="2"/>
+<path d="M24 2v12h11" fill="none" stroke="currentColor" stroke-width="2"/>
+<rect x="3" y="27" width="23" height="12" rx="2" fill="#333"/>
+<text x="14" y="36" font-size="8" fill="white" text-anchor="middle">PDF</text>
+</svg>
+<span>Αντίγραφο</span>
+</div>
+
+    
+  
+    
+    <div class="action" onclick="showQR()" style="cursor:pointer;">
+<svg viewBox="0 0 40 40">
+<path d="M3 3h12v12H3z M25 3h12v12H25z M3 25h12v12H3z" fill="none" stroke="currentColor" stroke-width="3"/>
+<path d="M7 7h4v4H7z M29 7h4v4h-4z M7 29h4v4H7z M23 23h5v5h-5z M32 24h5v5h-5z M24 33h4v4h-4z" fill="currentColor"/>
+</svg>
+<span>Προβολή<br>QR κωδικού</span>
+</div>
+
+   
+    <div class="action" onclick="showQR()" style="cursor:pointer;">
+<svg viewBox="0 0 40 40">
+<path d="M4 13V4h9 M27 4h9v9 M36 27v9h-9 M13 36H4v-9" fill="none" stroke="currentColor" stroke-width="2.5"/>
+<path d="M11 11h7v7h-7z M25 11h5v5h-5z M11 25h7v7h-7z M23 23h5v5h-5z" fill="none" stroke="currentColor" stroke-width="2"/>
+</svg>
+<span>Quick Scan</span>
+</div>
+  </div>
+
+  
+    
+  
+  
+
+  <main>
+    <div class="field">
+      <label>ΕΠΩΝΥΜΟ</label>
+      <h3>ΚΟΤΖΑΜΑΝΗΣ</h3>
+    </div>
+    
+    <div class="field">
+      <label>SURNAME</label>
+      <h3>KOTZAMANIS</h3>
+    </div>
+    
+    <div class="field">
+      <label>ΟΝΟΜΑ</label>
+      <h3>ΙΩΑΝΝΗΣ</h3>
+    </div>
+
+    <div class="field">
+      <label>GIVEN NAME</label>
+      <h3>IOANNIS</h3>
+    </div>
+    
+    <div class="field">
+      <label>ΟΝΟΜΑ ΠΑΤΕΡΑ</label>
+      <h3>ΑΘΑΝΑΣΙΟΣ</h3>
+    </div>
+
+    <div class="field">
+      <label>FATHER'S NAME</label>
+      <h3>ATHANASIOS</h3>
+    </div>
+    
+    <div class="field">
+      <label>ΟΝΟΜΑ ΜΗΤΕΡΑΣ (MOTHER'S NAME)</label>
+      <h3>ΕΥΑΝΘΙΑ</h3>
+    </div>
+    
+    <div class="field">
+      <label>ΗΜ. ΓΕΝΝΗΣΗΣ (DATE OF BIRTH)</label>
+      <h3>15/07/2008</h3>
+    </div>
+
+    <div class="field">
+      <label>ΤΟΠΟΣ ΓΕΝΝΗΣΗΣ (PLACE OF BIRTH)</label>
+      <h3>ΠΥΛΑΙΑ ΘΕΣΣΑΛΟΝΙΚΗ</h3>
+    </div>
+    
+    <div class="field">
+      <label>ΑΡΧΗ ΕΚΔΟΣΗΣ (ISSUANCE OFFICE)</label>
+      <h3>Α.Τ. ΚΑΛΛΙΝΔΟΙΩΝ</h3>
+    </div>
+
+    
+
+    <div id="qr" hidden onclick="hideQR()">
+<div class="qr-window" onclick="event.stopPropagation()">
+<img src="qr-code.jpeg" alt="Δοκιμαστικό QR">
+</div>
+</div>
+  </main>
+
+
+<div class="demo-code">
+<span>Κωδικός Εγγράφου: aYbauFGjBzdAvYYa-DegOA</span>
+<span></span>
+</div>
+
+<div class="demo-notice">
+  Δεν αποτελεί διεθνές ταξιδιωτικό έγγραφο  
+<br>
+ Not an international travel document
+  </div>
+  
+ 
+    
+<script>
+function loadPhoto(event) {
+  const file = event.target.files[0];
+  if (file) {
+    document.getElementById("myPhoto").src =
+      URL.createObjectURL(file);
+  }
+}
+
+function showQR() {
+  document.getElementById("qr").hidden = false;
+}
+
+function hideQR() {
+  document.getElementById("qr").hidden = true;
+}
+</script>
+
+
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
